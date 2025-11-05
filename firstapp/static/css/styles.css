@@ -1,0 +1,18 @@
+body {
+    background-color: #f0f8ff; /* Светло-голубой фон */
+    font-family: Arial, sans-serif;
+}
+.sidebar-nav {
+margin-top: 20px;
+padding: 0;
+list-style: none;
+}
+
+.page-header h1 {
+    color: #e74c3c; /* Красный цвет текста */
+    background-color: #fffacd; /* Светло-желтый фон */
+    padding: 15px 20px;
+    border-radius: 8px;
+    border-left: 5px solid #e74c3c;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
